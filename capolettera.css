@@ -1,0 +1,83 @@
+body {
+    background-color: black;
+    color:whitesmoke;
+}
+
+h1 {
+    margin: 1rem 0 1rem 0;
+    display: block;
+}
+
+p {
+    font-size: 1rem;
+}
+
+button {
+    font-size: 1rem;
+    max-width: 8rem;
+    border-color: rgb(160, 160, 160);
+    border-width: 0.3rem;
+    margin-top: 1rem;
+}
+
+button:active {
+    transform: translateY(0.2vh);
+}
+
+button:hover {
+    background-color: rgb(216, 216, 216);
+}
+
+button.stay-on {
+    background-color: rgb(160, 160, 160);
+}
+
+button.stay-on:hover {
+    background-color: rgb(129, 129, 129);
+}
+
+#Domine {
+    font-family: 'Domine', sans-serif;
+    margin-top: 4.5rem;
+}
+
+#Gravitas {
+    font-family: 'Gravitas One', sans-serif;
+    max-width: 10rem;
+}
+
+#Playwrite {
+    font-family: 'Playwrite Deutschland Grundschrift', sans-serif;
+}
+
+#Libertinus {
+    font-family: 'Libertinus Mono', sans-serif;
+}
+
+.button-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.container {
+    display: grid;
+    gap: 1em;
+    grid-template-columns: 30% 15rem;
+}
+
+.dropcap::first-letter {
+    float: left;
+    font-size: 2rem;
+    margin-right: 0.6rem;
+}
+
+.main-content {
+    grid-column-start: 2;
+}
+
+@media screen and (min-width: 800px) {
+    .container {
+        grid-template-columns: 45% 15rem;
+    }
+}
